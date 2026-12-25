@@ -15,6 +15,9 @@ the vr_fire capstone project. It's published in two places:
 - `.github/workflows/publish-github-pages.yml`: copies `site/` into the
   `chouithegewy.github.io` repo, leaving its `frogger3d/` folder alone
 - `mp3-frontend/`: the MP3 app served separately at `/tydle/` through the VPS reverse proxy
+- `/bfrc/` is chil_os chess, built and deployed from its own repo (`~/projects/chil_os`,
+  `deploy/deploy.sh`). nginx serves it from `/var/www/chil_os`, outside this site's docroot,
+  so `deploy.sh` here never touches it.
 - `repos.json`: from the earlier repo-index version of the site
 
 ## Publishing

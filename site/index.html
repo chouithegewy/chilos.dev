@@ -48,6 +48,8 @@
   .capstone .links { margin-top: 1rem; }
   .capstone .links a { margin-right: 1.25rem; white-space: nowrap; }
   .side { color: var(--dim); }
+  .side + .side { margin-top: 1rem; }
+  code { font: 0.85em ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
   .contact {
     margin-top: 3.2rem;
     padding-top: 1rem;
@@ -75,6 +77,7 @@
   </section>
 
   <p class="side">On the side, I'm fiddling with getting Super Smash Bros. Melee running natively in the browser with wasm. <a href="https://chilos.dev/ssbm/">Where it's at</a>.</p>
+  <p class="side">I also wrote chil_os, a small Rust operating system that boots in your browser, mostly so it could play blindfold, random and real-time chess. <a href="https://chilos.dev/bfrc/">Boot it</a>, or from a terminal: <code>ssh&nbsp;-p&nbsp;2222&nbsp;chilos.dev</code>.</p>
 </main>
 
 <footer class="contact">
